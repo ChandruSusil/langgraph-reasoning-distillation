@@ -1,0 +1,14 @@
+# Environment variables containing API keys
+.env
+
+# Local python environment and cache
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Downloaded raw documentation and datasets
+data/
+downloads/
+*.json
+*.jsonl
